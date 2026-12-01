@@ -1,0 +1,238 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Channel List Manager\n"
+"POT-Creation-Date: 2026-12-01\n"
+"PO-Revision-Date: 2026-12-01\n"
+"Language-Team: English\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: plugin.py
+msgid "Channel List Manager"
+msgstr "Channel List Manager"
+
+msgid "Download, manage and update channel lists and bouquets"
+msgstr "Download, manage and update channel lists and bouquets"
+
+#: MainScreen
+msgid "Channel Sources"
+msgstr "Available Channel Sources"
+
+msgid "Select category"
+msgstr "Filter by category: All"
+
+msgid "All"
+msgstr "All"
+
+msgid "Motor"
+msgstr "Motor"
+
+msgid "Premium"
+msgstr "Premium"
+
+msgid "HD"
+msgstr "HD"
+
+msgid "Sports"
+msgstr "Sports"
+
+msgid "Full"
+msgstr "Full"
+
+msgid "Movies"
+msgstr "Movies"
+
+msgid "News"
+msgstr "News"
+
+msgid "Entertainment"
+msgstr "Entertainment"
+
+msgid "Family"
+msgstr "Family"
+
+msgid "Description"
+msgstr "Description"
+
+msgid "Category"
+msgstr "Category"
+
+msgid "Size"
+msgstr "Download Size"
+
+msgid "Status"
+msgstr "Status"
+
+#: MainScreen buttons
+msgid "Install"
+msgstr "Install"
+
+msgid "Cancel"
+msgstr "Cancel"
+
+msgid "Favorites"
+msgstr "Favorites"
+
+msgid "Check Updates"
+msgstr "Check for Updates"
+
+#: InstallScreen
+msgid "Install Channel Package"
+msgstr "Install Channel Package"
+
+msgid "Select a package and press OK to install"
+msgstr "Select a package and press OK to install"
+
+msgid "Create Backup"
+msgstr "Create Backup"
+
+msgid "Backup"
+msgstr "Backup"
+
+msgid "Install"
+msgstr "Install"
+
+msgid "Download Status"
+msgstr "Download Progress"
+
+msgid "Progress"
+msgstr "Progress"
+
+msgid "Progress: {percent}%"
+msgstr "Progress: {percent}%"
+
+msgid "Ready"
+msgstr "Ready"
+
+msgid "Creating backup..."
+msgstr "Creating backup..."
+
+msgid "Downloading..."
+msgstr "Downloading {package}..."
+
+msgid "Extracting files..."
+msgstr "Extracting files..."
+
+msgid "Cleaning existing channels..."
+msgstr "Cleaning existing channels..."
+
+msgid "Installing channels..."
+msgstr "Installing channels..."
+
+msgid "Reloading channels..."
+msgstr "Reloading channels..."
+
+msgid "Installation complete!"
+msgstr "Installation complete!"
+
+msgid "Please restart your receiver"
+msgstr "Please restart your receiver"
+
+msgid "Error"
+msgstr "Error"
+
+msgid "Installation failed!"
+msgstr "Installation failed!"
+
+#: FavoritesScreen
+msgid "Manage Favorites"
+msgstr "Manage Favorites"
+
+msgid "Favorites: {count} items"
+msgstr "Favorites: {count} items (Use Green to remove)"
+
+msgid "No favorites yet"
+msgstr "No favorites yet"
+
+msgid "Remove"
+msgstr "Remove"
+
+msgid "Move Up"
+msgstr "Move Up"
+
+msgid "Move Down"
+msgstr "Move Down"
+
+msgid "Clear All"
+msgstr "Clear All"
+
+msgid "Done"
+msgstr "Done"
+
+msgid "Remove selected favorite?"
+msgstr "Remove selected favorite?"
+
+msgid "Remove all favorites?"
+msgstr "Remove all favorites?"
+
+#: SettingsScreen
+msgid "Settings"
+msgstr "Settings"
+
+msgid "Auto update at startup"
+msgstr "Auto update at startup"
+
+msgid "Show notifications"
+msgstr "Show notifications"
+
+msgid "Auto restart after install"
+msgstr "Auto restart after installation"
+
+msgid "Default source for quick update"
+msgstr "Default source for quick update"
+
+msgid "Press Save to keep changes"
+msgstr "Press Save to keep changes"
+
+#: UpdateCheck
+msgid "Check for Updates"
+msgstr "Check for Updates"
+
+msgid "New version available: {version}"
+msgstr "New version available: {version}"
+
+msgid "You are running the latest version"
+msgstr "You are running the latest version"
+
+msgid "Changes: "
+msgstr "Changes:"
+
+msgid "Package version"
+msgstr "Version"
+
+msgid "Release date"
+msgstr "Release Date"
+
+msgid "Last update"
+msgstr "Last Updated"
+
+#: Error messages
+msgid "Download failed: {error}"
+msgstr "Download failed: {error}"
+
+msgid "Extraction failed: {error}"
+msgstr "Extraction failed: {error}"
+
+msgid "Failed to copy files"
+msgstr "Failed to copy files"
+
+msgid "No channel data found"
+msgstr "No channel data found in package"
+
+msgid "Channel reload failed"
+msgstr "Channel reload failed"
+
+#: Backup messages
+msgid "Backup created successfully"
+msgstr "Backup created successfully"
+
+msgid "Backup failed: {error}"
+msgstr "Backup failed: {error}"
+
+msgid "Restore failed: {error}"
+msgstr "Restore failed: {error}"
+
+msgid "Backup not found"
+msgstr "Backup not found"

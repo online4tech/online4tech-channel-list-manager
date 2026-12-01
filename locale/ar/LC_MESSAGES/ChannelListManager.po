@@ -1,0 +1,242 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Channel List Manager\n"
+"POT-Creation-Date: 2026-12-01\n"
+"PO-Revision-Date: 2026-12-01\n"
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: plugin.py
+msgid "Channel List Manager"
+msgstr "مدير قوائم القنوات"
+
+msgid "Download, manage and update channel lists and bouquets"
+msgstr "تحميل وإدارة وتحديث قوائم القنوات والبوكيهات"
+
+#: MainScreen
+msgid "Channel Sources"
+msgstr "مصادر القنوات المتاحة"
+
+msgid "Select category"
+msgstr "حدد الفئة"
+
+msgid "All"
+msgstr "الكل"
+
+msgid "Motor"
+msgstr "موتور"
+
+msgid "Premium"
+msgstr "بونيوم"
+
+msgid "HD"
+msgstr "HD"
+
+msgid "Sports"
+msgstr "رياضة"
+
+msgid "Full"
+msgstr "كامل"
+
+msgid "Movies"
+msgstr "أفلام"
+
+msgid "News"
+msgstr "أخبار"
+
+msgid "Entertainment"
+msgstr "ترفيه"
+
+msgid "Family"
+msgstr "عائلة"
+
+msgid "Description"
+msgstr "الوصف"
+
+msgid "Category"
+msgstr "الفئة"
+
+msgid "Size"
+msgstr "الحجم"
+
+msgid "Status"
+msgstr "الحالة"
+
+#: MainScreen buttons
+msgid "Install"
+msgstr "تثبيت"
+
+msgid "Cancel"
+msgstr "إلغاء"
+
+msgid "Favorites"
+msgstr "المفضلة"
+
+msgid "Check Updates"
+msgstr "التحقق من التحديثات"
+
+#: InstallScreen
+msgid "Install Channel Package"
+msgstr "تثبيت حزمة القنوات"
+
+msgid "Select a package and press OK to install"
+msgstr "حدد حزمة واضغط موافق للتثبيت"
+
+msgid "Create Backup"
+msgstr "إنشاء نسخة احتياطية"
+
+msgid "Backup"
+msgstr "نسخة احتياطية"
+
+msgid "Install"
+msgstr "تثبيت"
+
+msgid "Download Status"
+msgstr "حالة التحميل"
+
+msgid "Progress"
+msgstr "التقدم"
+
+msgid "Progress: {percent}%"
+msgstr "التقدم: {percent}%"
+
+msgid "Ready"
+msgstr "جاهز"
+
+msgid "Creating backup..."
+msgstr "جاري إنشاء النسخة الاحتياطية..."
+
+msgid "Downloading..."
+msgstr "جاري التحميل..."
+
+msgid "Extracting files..."
+msgstr "جاري استخراج الملفات..."
+
+msgid "Cleaning existing channels..."
+msgstr "جاري تنظيف القنوات الحالية..."
+
+msgid "Installing channels..."
+msgstr "جاري تثبيت القنوات..."
+
+msgid "Reloading channels..."
+msgstr "جاري إعادة تحميل القنوات..."
+
+msgid "Installation complete!"
+msgstr "اكتم التثبيت!"
+
+msgid "Please restart your receiver"
+msgstr "يرجى إعادة تشغيل الجهاز"
+
+msgid "Error"
+msgstr "خطأ"
+
+msgid "Installation failed!"
+msgstr "فشل التثبيت!"
+
+msgid "Changes: "
+msgstr "التغييرات:"
+
+msgid "Package version"
+msgstr "إصدار الحزمة"
+
+msgid "Release date"
+msgstr "تاريخ الإصدار"
+
+msgid "Last update"
+msgstr "آخر تحديث"
+
+#: FavoritesScreen
+msgid "Manage Favorites"
+msgstr "إدارة المفضلات"
+
+msgid "Favorites: {count} items"
+msgstr "المفضلات: {count} عنصر (استخدم الأخضر للإزالة)"
+
+msgid "No favorites yet"
+msgstr "لا توجد مفضلات بعد"
+
+msgid "Remove"
+msgstr "إزالة"
+
+msgid "Move Up"
+msgstr "تحريك للأعلى"
+
+msgid "Move Down"
+msgstr "تحريك للأسفل"
+
+msgid "Clear All"
+msgstr "مسح الكل"
+
+msgid "Done"
+msgstr "تم"
+
+msgid "Remove selected favorite?"
+msgstr "هل تريد إزالة العنصر المحدد؟"
+
+msgid "Remove all favorites?"
+msgstr "هل تريد إزالة جميع المفضلات؟"
+
+#: SettingsScreen
+msgid "Settings"
+msgstr "الإعدادات"
+
+msgid "Auto update at startup"
+msgstr "تحديث تلقائي عند بدء التشغيل"
+
+msgid "Show notifications"
+msgstr "إظهار الإشعارات"
+
+msgid "Auto restart after install"
+msgstr "إعادة تشغيل تلقائية بعد التثبيت"
+
+msgid "Default source for quick update"
+msgstr "المصدر الافتراضي للتحديث السريع"
+
+msgid "Press Save to keep changes"
+msgstr "اضغط حفظ لحفظ التغييرات"
+
+#: UpdateCheck
+msgid "Check for Updates"
+msgstr "التحقق من التحديثات"
+
+msgid "New version available: {version}"
+msgstr "إصدار جديد متاح: {version}"
+
+msgid "You are running the latest version"
+msgstr "أنت تستخدم أحدث إصدارة"
+
+msgid "Error"
+msgstr "خطأ"
+
+msgid "Installation failed!"
+msgstr "فشل التثبيت!"
+
+msgid "Download failed: {error}"
+msgstr "فشل التحميل: {error}"
+
+msgid "Extraction failed: {error}"
+msgstr "فشل الاستخراج: {error}"
+
+msgid "Failed to copy files"
+msgstr "فشل نسخ الملفات"
+
+msgid "No channel data found"
+msgstr "لا يوجد بيانات القنوات"
+
+msgid "Channel reload failed"
+msgstr "فشل إعادة تحميل القنوات"
+
+msgid "Backup created successfully"
+msgstr "تم إنشاء النسخة الاحتياطية بنجاح"
+
+msgid "Backup failed: {error}"
+msgstr "فشل إنشاء النسخة الاحتياطية: {error}"
+
+msgid "Restore failed: {error}"
+msgstr "فشل استعادة النسخة الاحتياطية: {error}"
+
+msgid "Backup not found"
+msgstr "لم يتم العثور على النسخة الاحتياطية"

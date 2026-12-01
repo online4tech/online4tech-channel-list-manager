@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<skin>
+	<colors>
+		<color name="red" value="#C11B17"/>
+		<color name="green" value="#347235"/>
+		<color name="yellow" value="#EAC117"/>
+		<color name="blue" value="#0049bbff"/>
+		<color name="white" value="#FFFFFF"/>
+		<color name="black" value="#000000"/>
+		<color name="dark" value="#101010"/>
+		<color name="darker" value="#333333"/>
+		<color name="lightgray" value="#888888"/>
+		<color name="cyan" value="#00ccff"/>
+		<color name="orange" value="#ff8800"/>
+		<color name="gray" value="#aaaaaa"/>
+	</colors>
+	
+	<metainfo>
+		<name>Channel List Manager</name>
+		<description>Multi-source channel installer and manager</description>
+		<version>2.0.0</version>
+	</metainfo>
+	
+	<screen name="ChannelListMainScreen" position="center,center" size="850,600" backgroundColor="#101010">
+		<eLabel position="0,0" zPosition="-10" size="850,600" backgroundColor="#101010" />
+		
+		<widget name="menu" position="10,10" size="830,440" scrollbarMode="showOnDemand" 
+				itemHeight="50" font="Regular;26" foregroundColor="#FFFFFF" />
+		
+		<eLabel position="10,460" size="430,40" backgroundColor="#333333" />
+		<widget name="info" position="15,465" size="420,30" font="Regular;22" 
+				foregroundColor="#aaaaaa" halign="left" />
+		
+		<eLabel position="450,460" size="400,40" backgroundColor="#333333" />
+		<widget name="category" position="455,465" size="390,25" font="Regular;20" 
+				foregroundColor="#ff8800" halign="left" />
+		
+		<widget name="status" position="10,510" size="830,35" font="Regular;24" 
+				foregroundColor="#ffffff" halign="center" />
+		
+		<eLabel cornerRadius="15" position="20,540" size="150,40" backgroundColor="#C11B17" transparent="0" />
+		<eLabel cornerRadius="15" position="25,545" size="140,30" backgroundColor="#000000" transparent="0" />
+		<widget name="cancel_button" position="20,540" size="150,40" font="Regular;22" 
+				halign="center" valign="center" zPosition="4" foregroundColor="#FFFFFF" 
+				backgroundColor="#000000" transparent="1" />
+		
+		<eLabel cornerRadius="15" position="190,540" size="150,40" backgroundColor="#347235" transparent="0" />
+		<eLabel cornerRadius="15" position="195,545" size="140,30" backgroundColor="#000000" transparent="0" />
+		<widget name="install_button" position="190,540" size="150,40" font="Regular;22" 
+				halign="center" valign="center" zPosition="4" foregroundColor="#00FF00" 
+				backgroundColor="#000000" transparent="1" />
+		
+		<eLabel cornerRadius="15" position="360,540" size="150,40" backgroundColor="#EAC117" transparent="0" />
+		<eLabel cornerRadius="15" position="365,545" size="140,30" backgroundColor="#000000" transparent="0" />
+		<widget name="favorites_button" position="360,540" size="150,40" font="Regular;20" 
+				halign="center" valign="center" zPosition="4" foregroundColor="#EAC117" 
+				backgroundColor="#000000" transparent="1" />
+		
+		<eLabel cornerRadius="15" position="530,540" size="150,40" backgroundColor="#0049bbff" transparent="0" />
+		<eLabel cornerRadius="15" position="535,545" size="140,30" backgroundColor="#000000" transparent="0" />
+		<widget name="check_updates" position="530,540" size="150,40" font="Regular;20" 
+				halign="center" valign="center" zPosition="4" foregroundColor="#0049bbff" 
+				backgroundColor="#000000" transparent="1" />
+		
+		<scrollbar "scrollbar" position="845,10" size="10,440" zPosition="5" />
+	</screen>
+	
+	<screen name="ChannelInstallScreen" position="center,center" size="850,600" backgroundColor="#101010">
+		<eLabel position="0,0" zPosition="-10" size="850,600" backgroundColor="#101010" />
+		
+		<widget name="package_name" position="10,10" size="830,50" font="Regular;26" 
+				foregroundColor="#00ccff" halign="center" />
+		<widget name="description" position="10,60" size="830,60" font="Regular;20" 
+				foregroundColor="#aaaaaa" halign="center" />
+		<widget name="progress" position="10,130" size="830,30" font="Regular;22" 
+				foregroundColor="#ffffff" halign="center" />
+		<widget name="status" position="10,170" size="830,40" font="Regular;22" 
+				foregroundColor="#ffffff" halign="center" />
+		<widget name="progress_label" position="10,220" size="830,30" font="Regular;20" 
+				foregroundColor="#888888" halign="center" />
+		
+		<eLabel position="10,270" size="830,1" backgroundColor="#333333" />
+		
+		<widget name="backup_checkbox" position="20,290" size="810,40" font="Regular;22" 
+				foregroundColor="#ff8800" halign="center" />
+		
+		<eLabel cornerRadius="15" position="20,340" size="390,50" backgroundColor="#C11B17" transparent="0" />
+		<eLabel cornerRadius="15" position="25,345" size="380,40" backgroundColor="#000000" transparent="0" />
+		<widget name="backup_btn" position="20,340" size="390,50" font="Regular;22" 
+				halign="center" valign="center" zPosition="4" foregroundColor="#FFFFFF" 
+				backgroundColor="#000000" transparent="1" />
+		
+		<eLabel cornerRadius="15" position="440,340" size="390,50" backgroundColor="#347235" transparent="0" />
+		<eLabel cornerRadius="15" position="445,345" size="380,40" backgroundColor="#000000" transparent="0" />
+		<widget name="install_btn" position="440,340" size="390,50" font="Regular;22" 
+				halign="center" valign="center" zPosition="4" foregroundColor="#00FF00" 
+				backgroundColor="#000000" transparent="1" />
+		
+		<widget name="progress_bar" position="20,410" size="810,10" backgroundColor="#333333" />
+		<widget name="progress_filler" position="20,410" size="0,10" backgroundColor="#347235" />
+	</screen>
+	
+	<screen name="FavoritesManagementScreen" position="center,center" size="850,600" backgroundColor="#101010">
+		<eLabel position="0,0" zPosition="-10" size="850,600" backgroundColor="#101010" />
+		
+		<widget name="menu" position="10,10" size="830,440" scrollbarMode="showOnDemand" 
+				itemHeight="50" font="Regular;22" foregroundColor="#FFFFFF" />
+		<widget name="status" position="10,460" size="830,40" font="Regular;24" 
+				foregroundColor="#ffffff" halign="center" />
+		
+		<eLabel cornerRadius="15" position="20,510" size="190,40" backgroundColor="#C11B17" transparent="0" />
+		<widget name="remove_fav" position="25,515" size="180,30" font="Regular;18" halign="center" 
+				valign="center" zPosition="4" foregroundColor="#FFFFFF" backgroundColor="#000000" transparent="1" />
+		
+		<eLabel cornerRadius="15" position="230,510" size="190,40" backgroundColor="#347235" transparent="0" />
+		<widget name="move_up" position="235,515" size="180,30" font="Regular;18" halign="center" 
+				valign="center" zPosition="4" foregroundColor="#00FF00" backgroundColor="#000000" transparent="1" />
+		
+		<eLabel cornerRadius="15" position="440,510" size="190,40" backgroundColor="#EAC117" transparent="0" />
+		<widget name="move_down" position="445,515" size="180,30" font="Regular;18" halign="center" 
+				valign="center" zPosition="4" foregroundColor="#EAC117" backgroundColor="#000000" transparent="1" />
+		
+		<eLabel cornerRadius="15" position="650,510" size="190,40" backgroundColor="#0049bbff" transparent="0" />
+		<widget name="clear_all" position="655,515" size="180,30" font="Regular;16" halign="center" 
+				valign="center" zPosition="4" foregroundColor="#0049bbff" backgroundColor="#000000" transparent="1" />
+		
+		<eLabel cornerRadius="15" position="860,510" size="190,40" backgroundColor="#888888" transparent="0" />
+		<widget name="done" position="865,515" size="180,30" font="Regular;18" halign="center" 
+				valign="center" zPosition="4" foregroundColor="#FFFFFF" backgroundColor="#000000" transparent="1" />
+		
+		<scrollbar "scrollbar" position="845,10" size="10,440" zPosition="5" />
+	</screen>
+</skin>
