@@ -235,5 +235,4 @@ Contributions are welcome! Please submit issues and pull requests on the project
 
 ## Support
 
-For issues and support, please contact:
-- GitHub: https://github.com/emilnabil/channel-list-manager
+
