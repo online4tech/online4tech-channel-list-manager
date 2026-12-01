@@ -208,11 +208,6 @@ The plugin connects to GitHub raw content URLs to download channel packages. Eac
 - userbouquet files
 - Optional: satellites.xml
 
-### Update URL Format
-
-Update checks connect to:
-```
-https://raw.githubusercontent.com/emilnabil/channel-list-manager-updates/main/version.json
 ```
 
 Expected response format:
